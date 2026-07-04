@@ -1,0 +1,7 @@
+{
+  "name": "planchette",
+  "description": "Point at any macOS window and let Claude Code control it — click, type, screenshot, and drive another app's window.",
+  "version": "0.1.0",
+  "author": { "name": "Shahriar Shariati" },
+  "keywords": ["macos", "automation", "window", "computer-use", "accessibility"]
+}

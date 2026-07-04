@@ -1,0 +1,51 @@
+[project]
+name = "planchette"
+version = "0.1.0"
+description = "Point at any window and let a coding agent drive it."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Shahriar Shariati" }]
+keywords = ["automation", "window", "computer-use", "agent", "mcp", "macos"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Desktop Environment",
+    "Topic :: Software Development :: Testing",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "pillow>=10.0",
+    "pyobjc-framework-applicationservices>=10.0; sys_platform == 'darwin'",
+    "pyobjc-framework-cocoa>=10.0; sys_platform == 'darwin'",
+    "pyobjc-framework-quartz>=10.0; sys_platform == 'darwin'",
+    "mss>=9.0; sys_platform != 'darwin'",
+    "pynput>=1.7; sys_platform != 'darwin'",
+    "pywinctl>=0.3; sys_platform != 'darwin'",
+    "mcp>=1.12",
+]
+
+[project.urls]
+Homepage = "https://github.com/shahriarshm/planchette"
+Repository = "https://github.com/shahriarshm/planchette"
+Issues = "https://github.com/shahriarshm/planchette/issues"
+
+[project.scripts]
+planchette = "planchette.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["planchette"]

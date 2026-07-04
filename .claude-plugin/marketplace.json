@@ -1,0 +1,11 @@
+{
+  "name": "planchette-marketplace",
+  "owner": { "name": "Shahriar Shariati" },
+  "plugins": [
+    {
+      "name": "planchette",
+      "source": "./",
+      "description": "Point at any macOS window and let Claude Code control it — click, type, screenshot, and drive another app's window."
+    }
+  ]
+}
