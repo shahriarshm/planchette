@@ -1,9 +1,23 @@
-# planchette <img src="assets/icon.svg" align="right" width="88" alt="planchette icon">
+<p align="center">
+  <img src="assets/icon.svg" width="128" alt="planchette icon">
+</p>
 
-Point at any window, then let a coding agent drive it — click, type,
-screenshot, and control another app's window. No API key: the agent (Claude
-Code, Codex, Cursor, …) is the loop, through a small CLI of window-control
-primitives.
+<h1 align="center">planchette</h1>
+
+<p align="center">
+  Point at any window, then let a coding agent drive it — click, type,
+  screenshot, and control another app's window.
+</p>
+
+<p align="center">
+  <a href="https://pypi.org/project/planchette/"><img src="https://img.shields.io/pypi/v/planchette" alt="PyPI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
+</p>
+
+---
+
+No API key: the agent (Claude Code, Codex, Cursor, …) is the loop, through a
+small CLI of window-control primitives.
 
 ## Platforms
 
