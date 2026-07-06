@@ -32,8 +32,8 @@ Requires Python ≥3.10.
 
 ```bash
 # 1. Put the `planchette` CLI on PATH
-uv tool install planchette
-#    (ensure ~/.local/bin is on PATH; `uv tool update-shell` sets this up)
+curl -LsSf https://raw.githubusercontent.com/shahriarshm/planchette/main/install.sh | sh
+#    (or, if you already have uv: `uv tool install planchette`)
 ```
 
 Then wire it to your agent:
