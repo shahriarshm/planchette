@@ -18,11 +18,16 @@ Requires Python ≥3.10.
 
 ```bash
 # 1. Put the `planchette` CLI on PATH
-uv tool install .
+uv tool install planchette
 #    (ensure ~/.local/bin is on PATH; `uv tool update-shell` sets this up)
+```
 
-# 2a. Claude Code: add this repo as a plugin (from the repo root)
-#     In Claude Code:  /plugin  → add from this directory
+Then wire it to your agent:
+
+```text
+# 2a. Claude Code: install as a plugin
+#     /plugin marketplace add shahriarshm/planchette
+#     /plugin install planchette@planchette-marketplace
 # 2b. Any MCP-capable agent (Codex, Cursor, …): register `planchette mcp`
 #     — see "MCP mode" below.
 # 2c. Any other agent tool: point it at AGENTS.md in this repo —
